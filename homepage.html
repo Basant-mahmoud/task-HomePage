@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+          <style>
+     
+  .navbar .nav-link:hover {
+    color: rgb(69, 173, 173) !important;
+  }
+
+
+  .navbar .dropdown-menu .dropdown-item:hover {
+    background-color: rgba(69, 173, 173, 0.1); 
+    color: rgb(69, 173, 173) !important;       
+  }
+  .btn{
+      background-color: rgb(69, 173, 173);
+     color: #fff; 
+  }
+  
+  .btn-outline-success:hover {
+      background-color: rgb(117, 205, 205);
+  color: #fff; 
+  }
+  .color{
+        background-color: rgb(69, 173, 173);
+         /* padding: 20px 40px;      */
+   
+  }
+  .img-move {
+    transition: transform 0.5s ease-in-out;
+  }
+  .img-move:hover {
+   /* transform: translateX(10px);  
+     transform: rotateY(180deg); */
+      animation: danceMove 1.5s infinite ease-in-out;
+  
+  }
+  @keyframes danceMove {
+  0%   { transform: rotate(0deg) translateY(0); }
+  25%  { transform: rotate(3deg) translateY(-3px); }
+  50%  { transform: rotate(0deg) translateY(0); }
+  75%  { transform: rotate(-3deg) translateY(-3px); }
+  100% { transform: rotate(0deg) translateY(0); }
+}
+.icon-custom {
+  color: rgb(69, 173, 173);
+   text-shadow: 2px 2px 4px rgba(147, 218, 217, 0.2); 
+   margin: 5px;
+}
+.action-link {
+  text-decoration: none; 
+  color: black; 
+  display: flex; 
+  align-items: center; 
+  gap: 5px;
+}
+
+.action-link i {
+  color: rgb(69, 173, 173); 
+  font-size: 18px; 
+}
+.phone-box {
+  position: absolute;
+  top: 30px;
+  left: -50px;
+  background: rgba(255, 255, 255, 0.9); 
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+.phone-content {
+  display: flex;
+  align-items: center; 
+  gap: 8px; 
+}
+.phone-content i {
+  font-size: 20px; /* حجم الايكون */
+  color: #333;     
+}
+.phone-icon {
+  color: rgb(69, 173, 173);
+  margin-right: 8px; 
+}
+
+</style>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand ms-3" href="#">Medi<span style="color: rgb(69, 173, 173);">Nest</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link active ms-5" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-5" href="#">about</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-5" href="#">Department</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-5" href="#">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-5" href="#">Doctors</a>
+        </li>
+        <li class="nav-item dropdown ms-5">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            MorePages
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown ms-5">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Dropdone
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link  ms-5" aria-disabled="true">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="Appoitment">
+        <button class="btn btn-outline-success" type="submit">Appoitment</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="d-flex justify-content-center align-items-center mb-3" >
+  <div class="rounded-5 d-flex justify-content-center align-items-center mt-5 color py-4 px-5"  >
+    <h2 class="text-black text-center">Trusted Healthcare Provider</h2>
+  </div>
+</div>
+<!-- card -->
+ <div class="container-fluid d-flex justify-content-center">
+  <div class="card mb-3 w-75 custom-card">
+    <div class="row g-0">
+      
+      <!-- الصورة -->
+      <div class="col-md-4 position-relative">
+        <img src="./images/staff-8.webp" class=" img-fluid rounded-start img-move  h-100" alt="doctor">
+
+        <!-- البوكس اللي هيظهر فوق الصورة -->
+        <div class="phone-box">
+          <small class="d-block">24/7 Emergency</small>
+          <div class="phone-content d-flex align-items-center">
+            <i class="bi bi-telephone-fill" style="color: rgb(69, 173, 173); font-size:20px; margin-right:6px;"></i>
+            <h5 class="mb-0">01121841838</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- الكلام جنب الصورة -->
+      <div class="col-md-8">
+        <div class="card-body">
+          <h1 class="card-title">Excellence in Medical Care Since 1985</h1>
+          <p class="card-text">
+            Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. 
+            Pellentesque in ipsum id orci porta dapibus. Vivamus magna justo, 
+            lacinia eget consectetur sed, convallis at tellus..
+          </p>
+
+          <!-- الأرقام + الأيقونات -->
+          <div class="container text-center mt-4">
+            <div class="row">
+              <div class="col-4">
+                <h3><i class="bi bi-award icon-custom"></i> 35+</h3>
+                <small class="text-body-secondary">Years Experience</small>
+              </div>
+              <div class="col-4">
+                <h3><i class="bi bi-people-fill icon-custom"></i> 150+</h3>
+                <small class="text-body-secondary">Medical Specialists</small>
+              </div>
+              <div class="col-4">
+                <h3><i class="bi bi-geo-alt-fill icon-custom"></i> 12</h3>
+                <small class="text-body-secondary">Clinic Locations</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- الأزرار -->
+          <div class="row mt-4 g-0">
+            <div class="col-6">
+              <button class="btn btn-outline-success w-75 rounded-4">Schedule Consultation</button>
+            </div>
+            <div class="col-6">
+              <button class="btn btn-outline-success w-75 rounded-4 Watch">
+                <i class="bi bi-youtube"></i> Watch Our Story
+              </button>
+            </div>
+          </div>
+
+          <!-- اللينكات -->
+          <div class="row mt-4 g-2">
+            <div class="col-4">
+              <a href="#" class="action-link">
+                <i class="bi bi-calendar-check icon-custom"></i>
+                <span>Find Available Time</span>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="#" class="action-link">
+                <i class="bi bi-chat-dots icon-custom"></i>
+                <span>Chat With Here</span>
+              </a>
+            </div>
+            <div class="col-4">
+              <a href="#" class="action-link">
+                <i class="bi bi-file-medical icon-custom"></i>
+                <span>Patient Portal</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid text-center mt-3">
+    <h2>Excellence in Healthcare Since 1985</h2>
+    <p>
+        We are committed to providing world-class medical care through innovation, 
+        compassion, and unwavering dedication to our patients' wellbeing and recovery.
+    </p>
+</div>
+<div class="container my-5">
+  <div class="row g-4"> 
+    <div class="col-md-4">
+      <div class="card doctor-card shadow-sm p-3">
+        <div class="row align-items-center">
+
+          <div class="col-4 text-center position-relative">
+            <img src="./images/OIP (1).jpeg" alt="Doctor" class="rounded-circle img-fluid">
+            <span class="status-dot"></span>
+          </div>
+          <!-- بيانات الدكتور -->
+          <div class="col-8">
+            <h5 class="fw-bold mb-0">Dr. Jennifer Morgan</h5>
+            <p class="text-muted mb-1">Senior Cardiologist</p>
+            <div class="d-flex align-items-center mb-2">
+              <span class="badge bg-info text-white me-2">MD, FACC</span>
+              <span class="text-muted">18 years</span>
+            </div>
+            <!-- التقييم -->
+            <div class="d-flex align-items-center mb-3">
+              <div class="stars me-2">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+              </div>
+              <span class="fw-bold">4.9</span>
+              <small class="text-muted ms-1">(142 patients)</small>
+            </div>
+           
+            <div class="d-flex">
+              <button class="btn btn-outline-success me-2 w-50">Profile</button>
+              <button class="btn btn-outline-success w-50">Consult</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col-md-4">
+      <div class="card doctor-card shadow-sm p-3">
+        <div class="row align-items-center">
+          <div class="col-4 text-center position-relative">
+            <img src="./images/OIP (1).jpeg" alt="Doctor" class="rounded-circle img-fluid">
+            <span class="status-dot"></span>
+          </div>
+          <div class="col-8">
+            <h5 class="fw-bold mb-0">Dr. Sarah Lee</h5>
+            <p class="text-muted mb-1">Neurologist</p>
+            <div class="d-flex align-items-center mb-2">
+              <span class="badge bg-info text-white me-2">PhD</span>
+              <span class="text-muted">12 years</span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <div class="stars me-2">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-half text-warning"></i>
+              </div>
+              <span class="fw-bold">4.7</span>
+              <small class="text-muted ms-1">(210 patients)</small>
+            </div>
+            <div class="d-flex">
+              <button class="btn btn-outline-success me-2 w-50">Profile</button>
+              <button class="btn btn-outline-success w-50">Consult</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     
+    <div class="col-md-4">
+      <div class="card doctor-card shadow-sm p-3">
+        <div class="row align-items-center">
+          <div class="col-4 text-center position-relative">
+            <img src="./images/OIP (1).jpeg" alt="Doctor" class="rounded-circle img-fluid">
+            <span class="status-dot"></span>
+          </div>
+          <div class="col-8">
+            <h5 class="fw-bold mb-0">Dr. Sarah Lee</h5>
+            <p class="text-muted mb-1">Neurologist</p>
+            <div class="d-flex align-items-center mb-2">
+              <span class="badge bg-info text-white me-2">PhD</span>
+              <span class="text-muted">12 years</span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <div class="stars me-2">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-half text-warning"></i>
+              </div>
+              <span class="fw-bold">4.7</span>
+              <small class="text-muted ms-1">(210 patients)</small>
+            </div>
+            <div class="d-flex">
+              <button class="btn btn-outline-success me-2 w-50">Profile</button>
+              <button class="btn btn-outline-success w-50">Consult</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+     
+    <div class="col-md-4">
+      <div class="card doctor-card shadow-sm p-3">
+        <div class="row align-items-center">
+          <div class="col-4 text-center position-relative">
+            <img src="./images/OIP (1).jpeg" alt="Doctor" class="rounded-circle img-fluid">
+            <span class="status-dot"></span>
+          </div>
+          <div class="col-8">
+            <h5 class="fw-bold mb-0">Dr. Sarah Lee</h5>
+            <p class="text-muted mb-1">Neurologist</p>
+            <div class="d-flex align-items-center mb-2">
+              <span class="badge bg-info text-white me-2">PhD</span>
+              <span class="text-muted">12 years</span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <div class="stars me-2">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-half text-warning"></i>
+              </div>
+              <span class="fw-bold">4.7</span>
+              <small class="text-muted ms-1">(210 patients)</small>
+            </div>
+            <div class="d-flex">
+              <button class="btn btn-outline-success me-2 w-50">Profile</button>
+              <button class="btn btn-outline-success w-50">Consult</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+     
+    <div class="col-md-4">
+      <div class="card doctor-card shadow-sm p-3">
+        <div class="row align-items-center">
+          <div class="col-4 text-center position-relative">
+            <img src="./images/OIP (1).jpeg" alt="Doctor" class="rounded-circle img-fluid">
+            <span class="status-dot"></span>
+          </div>
+          <div class="col-8">
+            <h5 class="fw-bold mb-0">Dr. Sarah Lee</h5>
+            <p class="text-muted mb-1">Neurologist</p>
+            <div class="d-flex align-items-center mb-2">
+              <span class="badge bg-info text-white me-2">PhD</span>
+              <span class="text-muted">12 years</span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <div class="stars me-2">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-half text-warning"></i>
+              </div>
+              <span class="fw-bold">4.7</span>
+              <small class="text-muted ms-1">(210 patients)</small>
+            </div>
+            <div class="d-flex">
+              <button class="btn btn-outline-success me-2 w-50">Profile</button>
+              <button class="btn btn-outline-success w-50">Consult</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-md-4">
+      <div class="card doctor-card shadow-sm p-3">
+        <div class="row align-items-center">
+          <div class="col-4 text-center position-relative">
+            <img src="./images/OIP (1).jpeg" alt="Doctor" class="rounded-circle img-fluid">
+            <span class="status-dot"></span>
+          </div>
+          <div class="col-8">
+            <h5 class="fw-bold mb-0">Dr. Michael Brown</h5>
+            <p class="text-muted mb-1">Orthopedic Surgeon</p>
+            <div class="d-flex align-items-center mb-2">
+              <span class="badge bg-info text-white me-2">MD</span>
+              <span class="text-muted">20 years</span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <div class="stars me-2">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star text-warning"></i>
+              </div>
+              <span class="fw-bold">4.5</span>
+              <small class="text-muted ms-1">(98 patients)</small>
+            </div>
+            <div class="d-flex">
+              <button class="btn btn-outline-success me-2 w-50">Profile</button>
+              <button class="btn btn-outline-success w-50">Consult</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
